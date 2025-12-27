@@ -1,0 +1,15 @@
+White Night,Keigo Higashino,1999,TERSEDIA
+The Devotion of Suspect X,Keigo Higashino,2005,DIPINJAM
+Norwegian Wood,Haruki Murakami,1987,TERSEDIA
+Kafka on the Shore,Haruki Murakami,2002,DIPINJAM
+The Silent Cry,Kenzaburo Oe,1967,TERSEDIA
+White Night,Keigo Higashino,1999,TERSEDIA
+The Devotion of Suspect X,Keigo Higashino,2005,DIPINJAM
+Norwegian Wood,Haruki Murakami,1987,TERSEDIA
+Kafka on the Shore,Haruki Murakami,2002,DIPINJAM
+The Silent Cry,Kenzaburo Oe,1967,TERSEDIA
+White Night,Keigo Higashino,1999,TERSEDIA
+The Devotion of Suspect X,Keigo Higashino,2005,DIPINJAM
+Norwegian Wood,Haruki Murakami,1987,TERSEDIA
+Kafka on the Shore,Haruki Murakami,2002,DIPINJAM
+The Silent Cry,Kenzaburo Oe,1967,TERSEDIA
