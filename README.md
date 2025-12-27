@@ -14,37 +14,10 @@ Project dibuat menggunakan **Java + Maven** dan ditujukan untuk **tugas perkulia
 👤 Author
 
 Nama: Reyhan Fathir Alamsyah
+
 NIM: 24552011032
+
 Mata Kuliah: Pemrograman Berorientasi Objek
-
----
-
-## 📂 Struktur Project
-
-PERTEMUAN11
-├─ src
-│ └─ main
-│ ├─ java
-│ │ └─ com/example
-│ │ ├─ Latihan1
-│ │ │ └─ LatihanWrapperClass.java
-│ │ ├─ Latihan2
-│ │ │ ├─ LatihanEnumClass.java
-│ │ │ └─ Level.java
-│ │ ├─ Latihan3
-│ │ │ └─ LatihanFileReading.java
-│ │ ├─ Latihan4
-│ │ │ └─ LatihanFileWriting.java
-│ │ └─ Latihan5
-│ │ ├─ Buku.java
-│ │ ├─ Perpustakaan.java
-│ │ └─ StatusBuku.java
-│ └─ resources
-│ └─ nilai_latihan3.txt
-├─ buku.txt
-├─ log.txt
-├─ pom.xml
-└─ README.md
 
 ---
 
